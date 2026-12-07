@@ -4,9 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portail des événements</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Portail des événements</h1>
-  <p>Site en construction. Le portail complet arrive bientôt.</p>
+  <header class="entete">
+    <div class="conteneur">
+      <h1>Portail des événements</h1>
+      <p>Séminaires, workshops et hackathons à venir et passés</p>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section class="filtres" aria-label="Filtres">
+      <input id="recherche" type="search" placeholder="Rechercher (titre, lieu, intervenant)…">
+      <select id="categorie" aria-label="Catégorie">
+        <option value="toutes">Toutes les catégories</option>
+      </select>
+      <select id="periode" aria-label="Période">
+        <option value="avenir">À venir</option>
+        <option value="passes">Passés</option>
+        <option value="tous">Tous</option>
+      </select>
+    </section>
+
+    <p id="compteur" class="compteur"></p>
+    <section id="liste" class="grille" aria-live="polite"></section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">Mini-projet Cloud Computing · Azure Static Web Apps + GitHub Actions</div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
