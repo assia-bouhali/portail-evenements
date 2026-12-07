@@ -70,9 +70,9 @@ npm start       # site sur http://localhost:3000
 4. Vérifier le rendu sur l'URL de preview, faire approuver, puis merger.
 
 ## Équipe
-| Rôle | Membre (GitHub) |
-|---|---|
-| P1 : Cloud / Azure | [assia-bouhali](https://github.com/assia-bouhali) |
-| P2 : Développement front | [fairouza2](https://github.com/fairouza2) |
-| P3 : Tests / Qualité | [saraelgad32](https://github.com/saraelgad32) |
-| P4 : CI/CD / GitHub | [Aya-Baali](https://github.com/Aya-Baali) |
+| Rôle | Membre | GitHub |
+|---|---|---|
+| P1 : Cloud / Azure | Assia Bouhali | [assia-bouhali](https://github.com/assia-bouhali) |
+| P2 : Développement front | Fairouz Altrach | [fairouza2](https://github.com/fairouza2) |
+| P3 : Tests / Qualité | Sara Elgad | [saraelgad32](https://github.com/saraelgad32) |
+| P4 : CI/CD / GitHub | Aya Baali | [Aya-Baali](https://github.com/Aya-Baali) |
